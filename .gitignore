@@ -1,0 +1,11 @@
+# Local Database
+/data
+
+# IDEs
+/.vscode
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
